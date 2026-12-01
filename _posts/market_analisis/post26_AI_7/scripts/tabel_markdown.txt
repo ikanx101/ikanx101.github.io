@@ -1,0 +1,12 @@
+<!-- Tabel 1: uji Benford -->
+|Data                                             |   n| Chi-square| p-value|    MAD|Vonis (MAD Nigrini) |
+|:------------------------------------------------|---:|----------:|-------:|------:|:-------------------|
+|Simulasi data asli (pendapatan, lognormal)       | 200|        3,3|   0,914| 0,0100|Sesuai              |
+|Simulasi gaya AI (pendapatan, mengumpul & bulat) | 200|      226,6| < 0,001| 0,0896|Tidak sesuai        |
+|Usia responden (rentang sempit 18-60)            | 200|      183,4| < 0,001| 0,0973|Tidak sesuai        |
+
+<!-- Tabel 2: ekor sebaran (juta Rp) -->
+|Data               | Min|  P5| Median|  P95|  Maks| Maks / Median|
+|:------------------|---:|---:|------:|----:|-----:|-------------:|
+|Simulasi data asli | 0,4| 1,1|    6,0| 36,7| 109,3|         18,2x|
+|Simulasi gaya AI   | 1,8| 3,2|    8,0| 12,0|  13,5|          1,7x|
