@@ -270,7 +270,7 @@ Anggaplah nilai sebenarnya **40%** — artinya, kalau populasi ini disurvei deng
 
 Dengan 10 orang: **satu dari enam survei akan memberi kesimpulan yang arahnya terbalik.** Dan **lebih dari separuh** akan meleset lebih dari 10 poin dari nilai sebenarnya.
 
-Itu bukan kemungkinan teoretis. Itu frekuensi yang bisa dihitung. Kalau tim Yang Mulia melakukan survei 10 orang setiap bulan, dalam setahun akan ada **dua bulan** di mana kesimpulannya berlawanan arah.
+Itu bukan kemungkinan teoretis. Itu frekuensi yang bisa dihitung. Kalau tim saya melakukan survei 10 orang setiap bulan, dalam setahun akan ada **dua bulan** di mana kesimpulannya berlawanan arah.
 
 ---
 
@@ -353,7 +353,7 @@ Kalau datanya belum ada karena butuh 6 minggu kerja lapangan, maka 10 orang pun 
 
 ## Kalimat yang saya sarankan
 
-Kalau Yang Mulia menghadapi situasi serupa, ini rumusan yang menurut saya bisa dipertahankan:
+Kalau kita menghadapi situasi serupa, ini rumusan yang menurut saya bisa dipertahankan:
 
 > "Dari 10 wawancara, kami menemukan masalahnya nyata dan mekanismenya begini. Tetapi 10 orang tidak bisa memberi besaran — untuk menyatakan proporsi dengan ketelitian ±10 poin, kami butuh ±97 responden, dan itu bisa kami selesaikan dalam X hari. Kalau Bapak/Ibu memerlukan angka besaran, kami ajukan itu; kalau cukup arah dan mekanisme, hasil ini sudah bisa dipakai sekarang."
 
