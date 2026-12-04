@@ -250,28 +250,44 @@ rentang_prior <- t4 %>%
 cat("\n=== rentang kesimpulan akibat ganti prior (poin) ===\n")
 print(kable(rentang_prior %>% mutate(geser = koma(100 * geser, 1)), format = "pipe"))
 
-# kurva posterior untuk skenario 6 dari 10 dan 18 dari 30
+# kurva posterior: tiga skenario (10, 30, 97 orang) x tiga dugaan awal
+# label sengaja memakai bahasa sehari-hari, bukan istilah statistik
 grid_p <- seq(0.01, 0.99, length.out = 400)
 
 kurva_post <- t4 %>%
-  filter(skenario %in% c("6 dari 10", "18 dari 30")) %>%
+  filter(skenario %in% c("6 dari 10", "18 dari 30", "54 dari 97"),
+         nama %in% c("Datar", "Pesimis", "Optimis")) %>%
+  mutate(nama = recode(nama,
+                       "Datar"    = "Netral (tanpa dugaan)",
+                       "Pesimis"  = "Sudah merasa buruk",
+                       "Optimis"  = "Sudah merasa bagus"),
+         skenario = recode(skenario,
+                           "6 dari 10"  = "10 orang",
+                           "18 dari 30" = "30 orang",
+                           "54 dari 97" = "97 orang")) %>%
   rowwise() %>%
   mutate(p = list(grid_p), dens = list(dbeta(grid_p, a_post, b_post))) %>%
   unnest(c(p, dens)) %>%
-  ungroup()
+  ungroup() %>%
+  mutate(skenario = factor(skenario, levels = c("10 orang", "30 orang", "97 orang")),
+         nama = factor(nama, levels = c("Netral (tanpa dugaan)",
+                                        "Sudah merasa buruk",
+                                        "Sudah merasa bagus")))
 
 g4 <- ggplot(kurva_post, aes(x = p, y = dens, colour = nama)) +
   geom_line(linewidth = 1.1) +
   geom_vline(xintercept = 0.5, linetype = "dashed", colour = ABU, linewidth = 0.9) +
   facet_wrap(~ skenario) +
-  scale_colour_manual(values = c(ABU, BIRU, MERAH, HIJAU)) +
+  scale_colour_manual(values = c(ABU, MERAH, BIRU)) +
   scale_x_continuous(labels = percent_format(accuracy = 1)) +
-  labs(title = "Pada 10 orang, prior mengerjakan hampir seluruh pekerjaan",
-       subtitle = "Empat prior berbeda, data yang sama. Pada 30 orang, data mulai mendominasi",
-       x = "Proporsi sebenarnya", y = "Kepadatan posterior",
-       caption = "Garis putus-putus: ambang 50%") +
+  scale_y_continuous(labels = NULL) +
+  labs(title = "Dengan 10 orang, yang menentukan justru dugaan awal — bukan datanya",
+       subtitle = paste0("Datanya sama persis: 6 dari 10, 18 dari 30, 54 dari 97. ",
+                         "Makin banyak responden, makin kecil pengaruh dugaan awal."),
+       x = "Nilai sebenarnya yang mungkin", y = NULL,
+       caption = "Garis putus-putus: batas 50% (mayoritas)") +
   tema
-simpan(g4, "g4-prior-dominan.png", w = 11, h = 5.2)
+simpan(g4, "g4-prior-dominan.png", w = 13, h = 4.9)
 
 # ===========================================================================
 # 6. MEMECAH SAMPEL = KEMBALI KE TITIK AWAL

@@ -196,57 +196,114 @@ Jadi perdebatan "10 vs 100" sebenarnya perdebatan yang salah. Yang menentukan ad
 
 ## Apakah analisa Bayesian lebih tepat untuk n = 10?
 
-Ini pertanyaan yang paling sering muncul, dan jawaban saya: **ya untuk kejujuran, tidak untuk presisi.**
+Jawaban singkatnya: **ya untuk kejujuran, tidak untuk ketelitian.** Tetapi kalimat itu baru bisa dimengerti kalau kita tahu dulu apa yang sebenarnya dikerjakan Bayesian.
 
-### Yang tidak diberikan Bayesian
+### Bayesian itu apa, sebenarnya?
 
-Dengan prior datar Beta(1,1) dan hasil 6 dari 10, posterior-nya jadi Beta(7,5). Rata-ratanya 58,3%, dengan selang kredibel 95%: **30,8% – 83,3%**.
+Bayangkan Anda punya teman yang terkenal selalu tepat waktu. Bertahun-tahun ia tidak pernah terlambat.
 
-Bandingkan dengan metode Wilson yang tadi: **31,3% – 83,2%**.
+Suatu hari ia datang lima menit terlambat.
 
-**Nyaris identik.** Informasi yang masuk tetap 10 orang; Bayesian tidak menciptakan informasi baru. Kalau tujuannya "supaya n=10 jadi cukup", Bayesian **tidak menolong**.
+Apakah Anda langsung menyimpulkan bahwa ia orang yang tidak disiplin? Tentu tidak. Anda akan berpikir: *"ah, pasti ada hal mendadak."* Penilaian Anda hampir tidak berubah.
 
-### Yang benar-benar diberikan Bayesian
+Tetapi kalau ia terlambat sepuluh kali berturut-turut, ceritanya lain. Sekarang Anda benar-benar mengubah penilaian.
 
-**① Ketidakpastian yang tidak bisa diabaikan.** Selang kepercayaan sering dipotong jadi satu angka di slide. Posterior memaksa bentuk lengkapnya tampil: *"peluang nilai sebenarnya di atas 50% hanya 73%"*. Itu **kalimat keputusan**, bukan kalimat statistik.
+**Itulah Bayesian.**
 
-**② Meminjam kekuatan antar sel (*partial pooling*).** Ini keunggulan nyata. Kalau ada 12 segmen masing-masing 10 orang, model hirarkis menghasilkan taksiran yang lebih baik daripada 12 persentase mentah — karena segmen kecil "ditarik" ke rata-rata bersama.
+Kita selalu punya **dugaan awal** tentang sesuatu — dari pengalaman, dari data lama, atau dari pengetahuan umum. Lalu datang **bukti baru**. Keduanya digabung, dengan bobot sesuai kekuatan masing-masing.
 
-**③ Memasukkan pengetahuan masa lalu secara formal.** Kalau sudah tahu *baseline*-nya 60% dari survei sebelumnya, prior bisa mengunci taksiran agar tidak melonjak hanya karena 2–3 orang.
+Kalau buktinya sedikit, dugaan awal yang menang. Kalau buktinya banyak, bukti itu yang mengambil alih.
 
-**④ Bingkai probabilitas keputusan.** Pertanyaan rapat biasanya bukan "apakah signifikan", tapi "apakah kita perlu bertindak". Bayesian menjawab langsung.
+Cara berpikir seperti ini **sudah kita pakai setiap hari**. Yang dilakukan Bayesian hanyalah menuliskannya dalam bentuk hitungan — supaya bisa diperiksa dan dipertanggungjawabkan, bukan hanya berdasarkan perasaan.
 
-### Yang menyesatkan dari Bayesian pada n kecil
+Bedanya dengan analisa statistik biasa (yang saya pakai di bagian sebelumnya): metode biasa **hanya melihat bukti baru**, tanpa memasukkan dugaan awal. Bayesian menambahkan dugaan awal itu ke dalam hitungan.
 
-Ini yang harus disampaikan dengan jujur.
+Kedengarannya lebih pintar. Tetapi justru di situ masalahnya mulai.
+
+### Kalau dipakai pada 10 orang, apakah hasilnya jadi lebih baik?
+
+Mari kita coba pada kasus yang sama: 6 dari 10 orang menjawab "ya".
+
+| Cara menghitung | Rentang nilai sebenarnya |
+|---|---|
+| Tanpa dugaan awal (metode biasa) | 31% – 83% |
+| Dengan dugaan awal netral (Bayesian) | 31% – 83% |
+
+**Hampir sama persis.**
+
+Ini masuk akal kalau dipikirkan. Kalau dugaan awalnya netral — tidak condong ke mana-mana — maka yang tersisa hanyalah data. Dan datanya tetap 10 orang. Tidak ada yang bertambah.
+
+Ada ungkapan yang tepat untuk ini: **kacamata yang lebih jernih tidak menambah cahaya di ruangan.**
+
+Bayesian adalah kacamata yang lebih jernih. Ia membuat kita melihat lebih baik. Ia tidak menambah cahaya.
+
+Jadi kalau tujuannya "supaya 10 orang jadi cukup", Bayesian **tidak menolong**.
+
+### Jadi, apa gunanya?
+
+Ada — dan cukup nyata. Tiga hal.
+
+**① Memaksa kita jujur soal ketidakpastian.**
+
+Statistik biasa mudah dipotong jadi satu angka di slide: "60%". Bayesian memaksa bentuk lengkapnya ikut keluar: *"kemungkinan besar antara 31% dan 83%; peluang nilai sebenarnya di atas 50% sekitar 73%."*
+
+Kalimat kedua jauh lebih jujur. Dan yang lebih penting: **kalimat kedua itu bisa dipakai untuk mengambil keputusan**, sedangkan "60%" tidak. Sebab "60%" tidak memberi tahu seberapa jauh ia bisa meleset.
+
+**② Menolong kalau ada banyak kelompok kecil.**
+
+Bayangkan Anda menilai tiga cabang restoran baru. Cabang A dapat 3 ulasan, semuanya bintang lima. Cabang B dapat 3 ulasan, semuanya bintang satu. Cabang C belum ada ulasan sama sekali.
+
+Apakah Anda langsung menyimpulkan A restoran terbaik dan B yang terburuk? Tentu tidak. Naluri Anda berkata: *"tiga ulasan belum cukup; mungkin saja A sama saja dengan cabang lainnya."*
+
+Itu persis yang dilakukan Bayesian pada kelompok kecil: **menarik angka kelompok yang sampelnya sedikit ke arah pola keseluruhan**, supaya tidak melonjak liar hanya karena tiga orang.
+
+Ini berguna sekali untuk pekerjaan kita. Kalau survei 30 orang dipecah per kota, per gender, atau per kelas sosial, tiap kelompok tinggal 10 orang. Bayesian menolong di situ: angka tiap kelompok tidak dipercaya mentah-mentah, tetapi ditarik sebagian ke arah angka total.
+
+**③ Bisa memasukkan pengalaman masa lalu.**
+
+Kalau dari survei sebelumnya kita tahu bahwa angkanya biasanya sekitar 60%, pengetahuan itu tidak perlu dibuang. Bayesian bisa memakainya sebagai dugaan awal — sehingga hasil dari dua atau tiga orang tidak langsung mengguncang kesimpulan.
+
+### Yang berbahaya: ketika dugaan awal menentukan segalanya
+
+Sekarang bagian yang paling perlu diperhatikan.
+
+Kalau buktinya hanya sedikit, maka **dugaan awal yang menentukan hasil — bukan datanya.**
+
+Kembali ke analogi teman tadi. Andaikan Anda sudah punya prasangka buruk tentang dia, lalu ia terlambat sekali. Anda akan berkata: *"nah, benar kan."* Sebaliknya, kalau Anda mengaguminya, kejadian yang sama akan Anda baca sebagai *"pasti ada alasan penting."*
+
+**Kejadiannya sama. Kesimpulannya berlawanan.**
+
+Itu yang terjadi pada data kecil. Perhatikan tabel berikut — isinya tiga data yang berbeda, dan tiap data dihitung dengan tiga dugaan awal yang berbeda:
+
+| Data | Yang sudah merasa buruk | Yang netral | Yang sudah merasa bagus | Selisih |
+|:---:|:---:|:---:|:---:|:---:|
+| **6 dari 10 orang** | 40% | 58% | 70% | **30 poin** |
+| **18 dari 30 orang** | 50% | 59% | 65% | 15 poin |
+| **54 dari 97 orang** | 52% | 56% | 58% | **5,6 poin** |
+
+Pada 10 orang, selisihnya **30 poin** — hanya karena dugaan awalnya diganti. Dan bukan hanya angkanya yang bergeser, keyakinannya juga: yang sudah merasa bagus akan berkata *"97% yakin ini mayoritas"*, yang sudah merasa buruk berkata *"18% saja"*. **Datanya sama persis.**
 
 ![](https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/market_analisis/post29_sampel_kecil/g4-prior-dominan.png)
 
-Gambar di atas memakai **data yang sama persis** — 6 dari 10 dan 18 dari 30 — tetapi dengan empat prior yang berbeda:
+Lalu apa yang terjadi kalau datanya diperbesar? Perhatikan kolom terakhir tabel di atas: **30 poin, 15 poin, 5,6 poin.** Semakin banyak data, semakin kecil pengaruh dugaan awal. Pada 97 orang, dugaan awal hampir tidak lagi penting — **datanya yang berbicara.**
 
-| Data | Prior | Rata-rata posterior | Peluang p > 50% |
-|---|---|:---:|:---:|
-| **6 dari 10** | Datar | 58,3% | 73% |
-| **6 dari 10** | Pesimis | **40,0%** | **18%** |
-| **6 dari 10** | Optimis | **70,0%** | **97%** |
-| 18 dari 30 | Datar | 59,4% | 86% |
-| 18 dari 30 | Pesimis | 50,0% | 50% |
-| 18 dari 30 | Optimis | 65,0% | 97% |
-| 54 dari 97 | Datar | 55,6% | 87% |
-| 54 dari 97 | Pesimis | 52,3% | 69% |
-| 54 dari 97 | Optimis | 57,9% | 95% |
+Itu kabar baiknya. Tetapi konsekuensinya jelas, dan agak tidak nyaman:
 
-Pada 10 orang, **mengganti prior dari pesimis ke optimis menggeser taksiran sebesar 30 poin persentase.** Dari 40% ke 70%. Dan peluangnya berubah dari "18% di atas 50%" menjadi "97% di atas 50%". **Dari data yang sama persis.**
+> **Pada 10 orang, yang berbicara bukan data — melainkan dugaan awal orang yang memasukkannya.**
 
-Pada 30 orang, geserannya 15 poin. Pada 97 orang, 5,6 poin.
+Dan dugaan awal itu tidak pernah tertulis di laporan. Ia ada di kepala.
 
-Jadi pertanyaannya jadi sederhana dan agak tidak nyaman: **kalau kesimpulan berubah hanya karena priornya diganti, sebenarnya data itu mengajarkan apa?**
+### Satu uji sederhana yang bisa dilakukan siapa saja
 
-Uji sensitivitas prior bukan kemewahan statistik — itu **syarat minimum** kalau mau memakai Bayesian pada data kecil.
+Kalau tetap ingin memakai Bayesian pada data kecil, lakukan ini:
 
-### Vonis saya soal Bayesian
+> **Hitung tiga kali — dengan dugaan awal pesimis, netral, dan optimis. Kalau kesimpulannya berubah banyak, berarti data itu belum mengajarkan apa pun.**
 
-Bayesian adalah **disiplin berpikir**, bukan alat penyelamat data kecil.
+Ini bukan langkah statistik yang rumit. Ini kejujuran dasar: **kalau hasilnya bisa diatur dari belakang, maka hasilnya bukan temuan.**
+
+### Vonis saya
+
+Bayesian adalah **cara berpikir yang lebih disiplin**, bukan alat penyelamat data kecil.
 
 Ia membuat kita jujur. Ia tidak membuat 10 orang menjadi 100.
 
@@ -371,7 +428,7 @@ Kalau saya rangkum, ada empat hal yang saya bawa pulang dari diskusi ini:
 
 **Kedua, yang berbahaya bukan sampel kecilnya — tapi satu angka yang keluar dari ruangan tanpa membawa keterbatasannya.** Data kecil yang jujur menyebut dirinya kecil itu aman. Data kecil yang lupa dirinya kecil itu yang merugikan.
 
-**Ketiga, Bayesian bukan penyelamat.** Ia membuat ketidakpastian terlihat. Ia tidak menghilangkannya. Pada 10 orang, prior mengerjakan hampir seluruh pekerjaan — dan itu harus diuji, bukan disembunyikan.
+**Ketiga, Bayesian bukan penyelamat.** Ia membuat ketidakpastian terlihat. Ia tidak menghilangkannya. Pada 10 orang, dugaan awal mengerjakan hampir seluruh pekerjaan — dan itu harus diuji, bukan disembunyikan.
 
 **Keempat, hambatannya biasanya bukan waktu.** Dua minggu cukup untuk 100 responden. Yang membuat kita berhenti di 10 orang hampir selalu asumsi, bukan tenggat.
 
