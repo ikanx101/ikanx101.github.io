@@ -1,0 +1,165 @@
+
+
+====================  0. KEBENARAN (utility rata-rata populasi)  ====================
+             Rasa enak       Harga terjangkau            Rendah gula 
+                  1.36                   0.80                   0.64 
+                 Halal       Merek terpercaya Mudah dicari di warung 
+                  0.60                   0.50                   0.42 
+        Tanpa pengawet         Tinggi protein         Ukuran praktis 
+                  0.24                   0.16                  -0.24 
+       Kemasan menarik 
+                 -0.94 
+
+
+====================  1. DESAIN MAXDIFF  ====================
+Skor ketidakseimbangan (0 = BIBD sempurna): 0 
+Frekuensi kemunculan tiap atribut: 6 6 6 6 6 6 6 6 6 6 
+Frekuensi pasangan (min, max): 2 2 
+Set  1: Harga terjangkau | Halal | Merek terpercaya | Ukuran praktis
+Set  2: Rasa enak | Kemasan menarik | Merek terpercaya | Tanpa pengawet
+Set  3: Rasa enak | Rendah gula | Halal | Merek terpercaya
+Set  4: Halal | Mudah dicari di warung | Tanpa pengawet | Ukuran praktis
+Set  5: Rendah gula | Kemasan menarik | Tanpa pengawet | Ukuran praktis
+Set  6: Rasa enak | Harga terjangkau | Tinggi protein | Tanpa pengawet
+Set  7: Kemasan menarik | Tinggi protein | Merek terpercaya | Ukuran praktis
+Set  8: Rasa enak | Mudah dicari di warung | Tinggi protein | Ukuran praktis
+Set  9: Rendah gula | Harga terjangkau | Kemasan menarik | Mudah dicari di warung
+Set 10: Rasa enak | Rendah gula | Harga terjangkau | Ukuran praktis
+Set 11: Harga terjangkau | Mudah dicari di warung | Merek terpercaya | Tanpa pengawet
+Set 12: Rendah gula | Halal | Tinggi protein | Tanpa pengawet
+Set 13: Rasa enak | Halal | Kemasan menarik | Mudah dicari di warung
+Set 14: Harga terjangkau | Halal | Kemasan menarik | Tinggi protein
+Set 15: Rendah gula | Mudah dicari di warung | Tinggi protein | Merek terpercaya
+
+
+====================  2-3. CONTOH JAWABAN RESPONDEN 1  ====================
+Segmen: Praktis-Hemat | gaya: 0.64 
+             Rasa enak            Rendah gula       Harga terjangkau 
+                     5                      5                      5 
+                 Halal        Kemasan menarik Mudah dicari di warung 
+                     5                      4                      5 
+        Tinggi protein       Merek terpercaya         Tanpa pengawet 
+                     5                      5                      5 
+        Ukuran praktis 
+                     4 
+Set 1: [Harga terjangkau, Halal, Merek terpercaya, Ukuran praktis] -> BEST: Harga terjangkau | WORST: Halal
+Set 2: [Rasa enak, Kemasan menarik, Merek terpercaya, Tanpa pengawet] -> BEST: Rasa enak | WORST: Tanpa pengawet
+Set 3: [Rasa enak, Rendah gula, Halal, Merek terpercaya] -> BEST: Rasa enak | WORST: Merek terpercaya
+
+
+====================  4. LIKERT  ====================
+# A tibble: 10 × 5
+   atribut                 mean   t2b  top1 u_benar
+   <chr>                  <dbl> <dbl> <dbl>   <dbl>
+ 1 Rasa enak               4.36 0.883 0.487    1.36
+ 2 Harga terjangkau        4.32 0.863 0.467    0.8 
+ 3 Merek terpercaya        4.2  0.817 0.397    0.5 
+ 4 Halal                   4.22 0.803 0.417    0.6 
+ 5 Rendah gula             4.22 0.8   0.443    0.64
+ 6 Mudah dicari di warung  4.14 0.797 0.377    0.42
+ 7 Tanpa pengawet          4.11 0.773 0.37     0.24
+ 8 Tinggi protein          4.11 0.75  0.373    0.16
+ 9 Ukuran praktis          3.92 0.71  0.263   -0.24
+10 Kemasan menarik         3.74 0.61  0.2     -0.94
+Rata-rata skor seluruh atribut: 4.13 
+Proporsi responden yang memberi skor 4/5 untuk SEMUA atribut: 0.333 
+Proporsi responden yang memberi skor 4/5 untuk >= 8 atribut: 0.637 
+  skor Freq           p
+1    1    5 0.001666667
+2    2   70 0.023333333
+3    3  583 0.194333333
+4    4 1204 0.401333333
+5    5 1138 0.379333333
+
+
+====================  5. MAXDIFF COUNTING  ====================
+# A tibble: 10 × 5
+   atribut                 best worst muncul skor_bw
+   <chr>                  <int> <int>  <int>   <dbl>
+ 1 Rasa enak                772   142   1800   0.35 
+ 2 Harga terjangkau         592   265   1800   0.182
+ 3 Rendah gula              579   366   1800   0.118
+ 4 Halal                    506   328   1800   0.099
+ 5 Merek terpercaya         437   378   1800   0.033
+ 6 Mudah dicari di warung   406   353   1800   0.029
+ 7 Tanpa pengawet           396   443   1800  -0.026
+ 8 Tinggi protein           421   546   1800  -0.069
+ 9 Ukuran praktis           262   683   1800  -0.234
+10 Kemasan menarik          129   996   1800  -0.482
+
+
+====================  6. CONDITIONAL LOGIT + SHARE OF PREFERENCE  ====================
+# A tibble: 10 × 7
+   atribut                utility share    lo    hi skor_bw u_benar
+   <chr>                    <dbl> <dbl> <dbl> <dbl>   <dbl>   <dbl>
+ 1 Rasa enak                0.828 0.204 0.189 0.22    0.35     1.36
+ 2 Harga terjangkau         0.418 0.136 0.125 0.149   0.182    0.8 
+ 3 Rendah gula              0.25  0.115 0.102 0.128   0.118    0.64
+ 4 Halal                    0.226 0.112 0.104 0.122   0.099    0.6 
+ 5 Merek terpercaya         0.082 0.097 0.09  0.104   0.033    0.5 
+ 6 Mudah dicari di warung   0.066 0.095 0.088 0.106   0.029    0.42
+ 7 Tanpa pengawet          -0.06  0.084 0.078 0.092  -0.026    0.24
+ 8 Tinggi protein          -0.184 0.074 0.066 0.085  -0.069    0.16
+ 9 Ukuran praktis          -0.524 0.053 0.048 0.057  -0.234   -0.24
+10 Kemasan menarik         -1.10  0.03  0.027 0.032  -0.482   -0.94
+Korelasi utility logit vs skor BW counting: 0.9996 
+Rasio share Rasa enak / Halal: 1.83 
+Rasio share Rasa enak / Kemasan: 6.89 
+
+
+====================  7. DAYA BEDA (45 pasangan, uji t berpasangan + koreksi Holm)  ====================
+Likert  : 0.556 
+MaxDiff : 0.8 
+# A tibble: 2 × 4
+  metode             tertinggi terendah rasio
+  <chr>                  <dbl>    <dbl> <dbl>
+1 Likert (top-2-box)     0.883   0.61    1.45
+2 MaxDiff (share)        0.204   0.0297  6.89
+
+
+====================  8. DUA WILAYAH (preferensi sama, wilayah B lebih royal memberi nilai)  ====================
+# A tibble: 10 × 7
+   atribut     `t2b_Wilayah A` `t2b_Wilayah B` `mean_Wilayah A` `mean_Wilayah B`
+   <chr>                 <dbl>           <dbl>            <dbl>            <dbl>
+ 1 Rasa enak             0.873           0.977             4.46             4.77
+ 2 Rendah gula           0.833           0.937             4.27             4.60
+ 3 Harga terj…           0.86            0.96              4.30             4.65
+ 4 Halal                 0.853           0.947             4.27             4.61
+ 5 Kemasan me…           0.647           0.84              3.81             4.22
+ 6 Mudah dica…           0.843           0.917             4.23             4.53
+ 7 Tinggi pro…           0.8             0.91              4.16             4.48
+ 8 Merek terp…           0.82            0.947             4.19             4.62
+ 9 Tanpa peng…           0.767           0.923             4.13             4.53
+10 Ukuran pra…           0.737           0.873             3.99             4.39
+# ℹ 2 more variables: `share_Wilayah A` <dbl>, `share_Wilayah B` <dbl>
+Jumlah atribut dengan T2B berbeda signifikan (p<0,05) antar wilayah: 10 dari 10 
+Rata-rata T2B: A = 0.803 | B = 0.923 
+Selisih share maksimum antar wilayah: 0.009 
+Uji LR beda preferensi MaxDiff antar wilayah: chi2 = 10.12 df = 9 p = 0.341 
+
+
+====================  9. SEGMENTASI (akurasi menebak segmen sebenarnya)  ====================
+Likert mentah        : 0.5 
+Likert dipusatkan    : 0.63 
+MaxDiff (skor BW ind): 0.947 
+Rata-rata gaya menjawab per klaster Likert mentah: 0.34 -0.57 
+Rata-rata skor Likert per klaster Likert mentah: 4.51 3.61 
+Ukuran klaster Likert mentah: 174 126 | MaxDiff: 166 134 
+
+
+====================  10. REPLIKASI (200 kali per ukuran sampel)  ====================
+# A tibble: 12 × 6
+   metode                 n spearman  top3 juara  seri
+   <chr>              <dbl>    <dbl> <dbl> <dbl> <dbl>
+ 1 Likert (rata-rata)    50    0.835 0.245 0.825 0.06 
+ 2 Likert (rata-rata)   100    0.891 0.235 0.965 0.005
+ 3 Likert (rata-rata)   200    0.936 0.29  1     0    
+ 4 Likert (rata-rata)   400    0.957 0.405 1     0    
+ 5 Likert (top-2-box)    50    0.754 0.21  0.67  0.195
+ 6 Likert (top-2-box)   100    0.82  0.155 0.87  0.085
+ 7 Likert (top-2-box)   200    0.885 0.185 0.91  0.035
+ 8 Likert (top-2-box)   400    0.924 0.225 0.995 0    
+ 9 MaxDiff (counting)    50    0.95  0.455 1     0    
+10 MaxDiff (counting)   100    0.971 0.575 1     0    
+11 MaxDiff (counting)   200    0.983 0.645 1     0    
+12 MaxDiff (counting)   400    0.993 0.71  1     0    
