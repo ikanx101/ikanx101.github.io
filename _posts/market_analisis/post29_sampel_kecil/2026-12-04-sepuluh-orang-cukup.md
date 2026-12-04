@@ -433,9 +433,3 @@ Kalau saya rangkum, ada empat hal yang saya bawa pulang dari diskusi ini:
 **Keempat, hambatannya biasanya bukan waktu.** Dua minggu cukup untuk 100 responden. Yang membuat kita berhenti di 10 orang hampir selalu asumsi, bukan tenggat.
 
 Nah lho!?
-
----
-
-**Catatan penulis:** seluruh angka di tulisan ini dihasilkan dari simulasi Monte Carlo, bukan dikutip dari ingatan. Skrip R lengkapnya ada di `scripts/simulasi.R` dalam folder tulisan ini, dengan `set.seed` yang tetap sehingga hasilnya bisa diulang persis. Enam tabel (t1–t6) dan enam grafik dihasilkan dari satu skrip yang sama. Tidak ada angka yang dikarang.
-
-Satu hal yang perlu saya sebutkan juga: simulasi mengandaikan **sampel acak**. Bila sampelnya *convenience*, semua selang di atas tidak berlaku — dan itu justru kesalahan yang lebih besar daripada ukuran sampelnya.
