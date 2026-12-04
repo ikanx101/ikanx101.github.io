@@ -13,7 +13,7 @@ tags:
   - Data Science
 ---
 
-Beberapa hari lalu saya duduk dalam satu diskusi dengan komisaris. Salah satu topiknya: bagaimana tim *market research* bisa menjawab pertanyaan-pertanyaan yang muncul di tengah rapat.
+Beberapa hari lalu saya duduk dalam satu diskusi dengan *board of directors*. Salah satu topiknya: bagaimana tim *market research* bisa menjawab pertanyaan-pertanyaan yang muncul di tengah rapat.
 
 Masalahnya klasik. Pertanyaan datang, data belum ada, dan rapat tidak bisa ditunda sampai survei selesai. Lalu muncul usulan yang kedengarannya sangat masuk akal:
 
