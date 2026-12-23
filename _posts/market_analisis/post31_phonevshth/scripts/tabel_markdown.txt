@@ -1,0 +1,58 @@
+### Profil tiga riset
+
+| Tahun | Cara survei | Wilayah | Responden | % pelajar/mahasiswa | % usia 13-19 |
+|---|---|---|---|---|---|
+| 2019 | Tatap muka, rumah ke rumah (acak) | DKI Jakarta saja | 230 | 17% | 9% |
+| 2022 | Telepon, responden berantai (*snowball*) | 4 wilayah | 450 | 13% | 11% |
+| 2026 | Tatap muka, dicegat di lokasi ramai (*central location*) | 4 wilayah | 320 | 31% | 18% |
+
+
+### Ukuran sampel efektif
+
+| Tahun | Responden | Responden efektif setelah dibobot | Bobot terbesar |
+|---|---|---|---|
+| 2019 | 230 | 182 | 2,77 |
+| 2022 | 450 | 329 | 3,34 |
+| 2026 | 320 | 320 | 1,00 |
+
+
+### Efek metode
+
+| Keluarga pertanyaan | Efek metode (log-odds) | Rentang 95% | Peluang menjawab "ya" (kali lipat) | Nilai "sebenarnya" di simulasi |
+|---|---|---|---|---|
+| Ingatan merek | 0,39 | 0,21 s.d. 0,57 | 1,5x | 1,3x |
+| Konsumsi & rekomendasi | 0,79 | 0,59 s.d. 0,95 | 2,2x | 2,0x |
+
+
+### Hasil akhir
+
+| Indikator | 2019 | 2022 telepon (mentah) | 2022 setara tatap muka | Rentang 95% | 2026 |
+|---|---|---|---|---|---|
+| Sejuk = merek minuman jeruk pertama diingat | 30% | 33% | **28%** | 23%–33% | 30% |
+| Sejuk = merek jeruk serbuk pertama diingat | 73% | 76% | **70%** | 65%–75% | 65% |
+| Sejuk = pilihan utama minuman jeruk | 42% | 48% | **43%** | 37%–49% | 44% |
+| Sejuk = pilihan utama jeruk serbuk | 76% | 81% | **76%** | 71%–81% | 67% |
+| Pernah minum Sejuk | 94% | 96% | **91%** | 87%–96% | 94% |
+| Minum Sejuk dalam 1 tahun terakhir | 68% | 86% | **79%** | 75%–84% | 69% |
+| Minum Sejuk dalam 1 bulan terakhir | 51% | 72% | **57%** | 51%–64% | 36% |
+| Promoter Sejuk (sangat merekomendasikan) | 39% | 42% | **27%** | 22%–33% | 35% |
+| Pernah minum Oranyo (pesaing) | 72% | 74% | **58%** | 53%–65% | 61% |
+| Pernah minum Jusbro (pesaing) | 79% | 89% | **79%** | 74%–84% | 81% |
+
+
+### Angka mentah
+
+| Indikator | 2019 | 2022 | 2026 |
+|---|---|---|---|
+| Sejuk = merek minuman jeruk pertama diingat | 25% | 33% | 30% |
+| Sejuk = merek jeruk serbuk pertama diingat | 67% | 76% | 65% |
+| Sejuk = pilihan utama minuman jeruk | 35% | 48% | 44% |
+| Sejuk = pilihan utama jeruk serbuk | 70% | 81% | 67% |
+| Pernah minum Sejuk | 91% | 96% | 94% |
+| Minum Sejuk dalam 1 tahun terakhir | 64% | 86% | 69% |
+| Minum Sejuk dalam 1 bulan terakhir | 50% | 72% | 36% |
+| Promoter Sejuk (sangat merekomendasikan) | 29% | 42% | 35% |
+| Pernah minum Oranyo (pesaing) | 63% | 74% | 61% |
+| Pernah minum Jusbro (pesaing) | 78% | 89% | 81% |
+
+
