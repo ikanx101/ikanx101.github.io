@@ -37,7 +37,7 @@ Setelah itu, saya coba tanyakan ke semua rekan kerja yang saya kenal baik di *he
 
 > Berbeda dengan visa lainnya, *visa stop-over* hanya memperbolehkan pelancong untuk masuk Arab Saudi maksimum $4 \times 24$ jam dan tidak boleh dilanggar!
 
-![](prolog1.png){fig-align="center" width="650"}
+![](../../../assets/images/umrah/prolog1.png){fig-align="center" width="650"}
 
 **Perlu saya informasikan bahwa Arab Saudi memperbolehkan pelancong menggunakan semua jenis visa untuk melakukan umrah.**
 
@@ -53,7 +53,7 @@ Caranya sederhana, yakni:
 2.  Jika tanggal keberangkatan kita *under 90 days* dari tanggal pembelian tiket, maka akan langsung muncul pilihan pembuatan *visa stop-over*. Kita bisa langsung buat. Dalam hitungan tak lebih dari tiga jam, visa sudah kita terima dengan biaya yang “murah”.
 3.  Jika tanggal keberangkatan kita *over 90 days* dari tanggal pembelian tiket, maka menu *visa stop-over* baru akan muncul saat tanggalan *under 90 days*.
 
-![sumber: SaudiA](flight1.png){fig-align="center" width="650"}
+![sumber: SaudiA](../../../assets/images/umrah/flight1.png){fig-align="center" width="650"}
 
 Setelah itu, kami cukup cari dan *book* akomodasi sesuai dengan *budget* yang disetujui bersama.
 
@@ -132,7 +132,7 @@ Setibanya di Bandara Madinah, kami memasuki bagian imigrasi dengan lancar dan pe
 
 Kenapa harus naik bus ke Masjid Nabawi? Karena hotel kami menginap pada tanggal 18 Oktober (Taiba Suites) berletak persis di depan pintu masuk. Kalaupun naik taksi, kami tetap harus *geret-geret* koper ke sana. Selain itu, pada pertengahan tahun, saya mendapati video Youtubers Madinah yang memberikan saran terkait Bus 400.
 
-![sumber: situs resmi Bus Madinah](bus400.png){fig-align="center" width="650"}
+![sumber: situs resmi Bus Madinah](../../../assets/images/umrah/bus400.png){fig-align="center" width="650"}
 
 Kami naik bus dari *gate* 5 Bandara Madinah. Tidak susah mencarinya karena Bandara Madinah sangat mungil. Cari saja pintu keluar paling kanan. Bus tersebut muncul setiap 30 menit sekali. Pembayarannya dengan menggunakan *Visa / Mastercard tap pay*. Supir sekaligus kenek akan **menolak semua pembayaran tunai**. Pada umrah kali ini saya mengandalkan kartu debit dari Bank Jago Syariah dan Jenius (sebagai cadangan).
 
@@ -170,7 +170,7 @@ Bisa saya katakan bahwa salah satu negara dengan pelancong umrah terbanyak di Ar
 
 Pintu 19 adalah pintu khusus jamaah pria (ikhwan) di Masjid Nabawi. Setiap hari antara shalat maghrib dan isya ada kajian rutin berbahasa Indonesia yang dibawakan oleh **Ustadz Ariful Bahri**. Beliau adalah lulusan S1 - S3 di Universitas Islam Madinah yang menjadi penceramah rutin di sana. *InsyaAllah* banyak mutiara hikmah yang bisa dipetik setiap harinya.
 
-![sumber: dokumentasi ikanx101.com](pintu19.jpeg){fig-align="center" width="400"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/pintu19.jpeg){fig-align="center" width="400"}
 
 Akan ada pemandangan luar biasa setiap waktu tersebut di pintu 19. Kita bisa melihat banyaknya jamaah pria Indonesia yang berkumpul di sana. Setelah itu kita bisa saling berkenalan satu sama lain dengan jamaah asal Indonesia lainnya.
 
@@ -178,7 +178,7 @@ Akan ada pemandangan luar biasa setiap waktu tersebut di pintu 19. Kita bisa mel
 
 Seminggu sebelum umrah, saya berkesempatan menjajal *Whoosh* dari stasiun Padalarang ke stasiun Halim. Ternyata memang secepat itu dari Padalarang ke Halim. Jika speedometernya benar, Whoosh digeber langsung naik ke *top speed*-nya di sekitar 300 kmh dan pelan-pelan menurun selepas Cikunir.
 
-![sumber: dokumentasi ikanx101.com](stasiun.jpeg){fig-align="center" width="650"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/stasiun.jpeg){fig-align="center" width="650"}
 
 Saat hendak berpindah dari Madinah ke Mekkah, kami memesan tiket HHR (pp). Ekspektasi saya adalah pengalaman yang mirip dengan Whoosh bisa terulang di HHR.
 
@@ -186,7 +186,7 @@ Saya berangkat dari Taiba Suites Hotel di Madinah dengan menggunakan *taxi onlin
 
 Satu hal yang perlu saya sampaikan bahwa tempat penyimpanan koper untuk penumpang terbatas di setiap gerbongnya. Saya masih bisa menyimpan koper saya dengan menumpuk koper saya di atas koper orang lain sedangkan koper istri saya ditaruh di kabin atas tempat duduk. *Lumayan juga sih mengangkat kopernya, hehe*.
 
-![sumber: dokumentasi ikanx101.com](kabin_hhr.jpeg){fig-align="center" width="400"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/kabin_hhr.jpeg){fig-align="center" width="400"}
 
 HHR dari Madinah ke Makkah hanya punya satu pemberhentian di tengah, yakni Jeddah.
 
@@ -226,11 +226,11 @@ Pada saat saya umrah pada tahun 2022 lalu, restoran __Al Baik__ masih menjadi te
 
 Restoran ini ada di gedung __Taiba Front__ di lantai 2 di atas supermarket __Bin Dawood__.
 
-![sumber: dokumentasi ikanx101.com](ciken1.jpg){fig-align="center" width="400"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/ciken1.jpg){fig-align="center" width="400"}
 
-![sumber: dokumentasi ikanx101.com](ciken2.jpg){fig-align="center" width="400"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/ciken2.jpg){fig-align="center" width="400"}
 
-![sumber: dokumentasi ikanx101.com](ciken3.jpg){fig-align="center" width="400"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/ciken3.jpg){fig-align="center" width="400"}
 
 _Review_ saya terhadap restoran ini:
 
@@ -243,7 +243,7 @@ _Review_ saya terhadap restoran ini:
 
 Restoran ini satu gedung dengan hotel saya di __Taiba Suites__. Letaknya ada persis di depan lobi hotel. Selain itu, kita bsa mendapatkan cabang _Karak Express_ lainnya di dekat pintu masuk museum _Prophet Muhammad_ di depan _Raudhah_.
 
-![sumber: IG Karak](karak.png){fig-align="center" width="400"}
+![sumber: IG Karak](../../../assets/images/umrah/karak.png){fig-align="center" width="400"}
 
 _Review_ saya terhadap restoran ini:
 
@@ -256,7 +256,7 @@ _Review_ saya terhadap restoran ini:
 Salah satu restoran yang sedang viral di Arab Saudi adalah _Romansiah_. Di Mekkah, lokasinya ada di gedung Jabal Omar lantai 2. Cukup jalan lurus dari pintu 79 Masjidil Haram dan menyebrang jalan saja.
 
 
-![sumber: IG Romansiah](romansiah.jpg){fig-align="center" width="400"}
+![sumber: IG Romansiah](../../../assets/images/umrah/romansiah.jpg){fig-align="center" width="400"}
 
 _Review_ saya terhadap restoran ini:
 
@@ -268,7 +268,7 @@ _Review_ saya terhadap restoran ini:
 
 Satu lagi restoran yang kami coba di Madinah adalah _Zaitoon Restaurant_. Resto ini terletak satu gedung dengan museum _Creation of Life_ di lantai tiga (atau lantai dua kalau tidak salah). Hal yang menarik adalah, kami makan di sini selepas maghrib dan resto ini berisi semua orang lokal. Praktis hanya kami berdua yang merupakan pendatang.
 
-![sumber: Pemandangan di depan restoran - dokumentasi ikanx101.com](zaitoon.jpg){fig-align="center" width="450"}
+![sumber: Pemandangan di depan restoran - dokumentasi ikanx101.com](../../../assets/images/umrah/zaitoon.jpg){fig-align="center" width="450"}
 
 
 _Review_ saya terhadap restoran ini:
@@ -286,7 +286,7 @@ Waktu kunjungan untuk pria dimulai sekitar pukul 17 hingga jam 6 pagi sedangkan 
 
 > Setelah mendaftar, kita akan mendapatkan _barcode_ dua jam sebelum waktu kunjungan kita. _Barcode_ tersebut yang kemudian akan di-_scan_ oleh petugas di pintu masuk _Raudhah_.
 
-![sumber: Detik-detik pemeriksaan barcode di depan pintu Raudhah - dokumentasi ikanx101.com](raudhah.png){fig-align="center" width="350"}
+![sumber: Detik-detik pemeriksaan barcode di depan pintu Raudhah - dokumentasi ikanx101.com](../../../assets/images/umrah/raudhah.png){fig-align="center" width="350"}
 
 Setelah kita bisa masuk, kita cukup mengikuti arahan petugas yang ada di dalam. Sebenarnya kita bisa berlama-lama di dalam _Raudhah_ tapi karena kita harus bergantian dengan jamaah lainnya, jadi _cukup tau diri saja ya... hehehe_.
 
@@ -301,7 +301,7 @@ Kenapa hanya satu galon saja?
 
 > Saya khawatir nanti di Istanbul jadi repot kalau harus membawa dua dus (galon) Zamzam. Sambil berdoa semoga saat transit di Jeddah nanti dimudahkan untuk membeli satu galon lagi.
 
-![sumber: Outlet Penjualan Zamzam di Bandara Madinah - dokumentasi ikanx101.com](zam.jpeg){fig-align="center" width="350"}
+![sumber: Outlet Penjualan Zamzam di Bandara Madinah - dokumentasi ikanx101.com](../../../assets/images/umrah/zam.jpeg){fig-align="center" width="350"}
 
 Saat berada di kounter _check in_ _Saudi Airlines_, saya diinfokan bahwa penerbangan saya dari Medinah - Istanbul - Jeddah - Soetta merupakan _connecting flights_. Artinya dua koper saya dan Zamzam baru akan muncul saat di Soetta.
 
@@ -327,13 +327,13 @@ Keesokannya saat kami hendak _check in_ kembali untuk terbang ke Jeddah - Soetta
 
 > Justru saya mendapatkan kelebihan satu Zamzam - Alhamdulillah.
 
-![sumber: Dua Zamzam di Akhir Perjalanan - dokumentasi ikanx101.com](duazam.jpeg){fig-align="center" width="350"}
+![sumber: Dua Zamzam di Akhir Perjalanan - dokumentasi ikanx101.com](../../../assets/images/umrah/duazam.jpeg){fig-align="center" width="350"}
 
 Oh iya sebagai informasi, Zamzam tidak dihitung sebagai bagasi dan _free of charge_ di _Saudi Airlines_. Proses _drop_-nya juga dilakukan langsung dikonter _check in_.
 
 Sesampainya di Soetta, _alhamdulillah_ semua koper kami muncul secara berbarengan. Sedangkan Zamzam bisa kita ambil di konter khusus Zamzam di ujung terminal 3 Soetta.
 
-![sumber: Konter Pengambilan Zamzam - dokumentasi ikanx101.com](konterzam.jpeg){fig-align="center" width="350"}
+![sumber: Konter Pengambilan Zamzam - dokumentasi ikanx101.com](../../../assets/images/umrah/konterzam.jpeg){fig-align="center" width="350"}
 
 
 ## Tips _Booking_ _Private Taxi Transfer_ Bandara Istanbul - Hotel (pp)
@@ -344,7 +344,7 @@ Awalnya saya hendak mencari taksi langsung di Bandara Istanbul sampai ke hotel t
 
 Saya akhirnya coba buka aplikasi _booking.com_ dan mendapatkan penawaran yang sangat baik. Untuk taxi Bandara - Hotel (pp) saya hanya cukup membayarkan 47 Euro.
 
-![sumber: Private Taxi di booking.com - dokumentasi ikanx101.com](tazi.jpeg){fig-align="center" width="350"}
+![sumber: Private Taxi di booking.com - dokumentasi ikanx101.com](../../../assets/images/umrah/tazi.jpeg){fig-align="center" width="350"}
 
 Biasanya H-1, petugas _admin taxi_ akan menghubungi kita melalui _Whatsapp_ untuk mengkonfirmasi beberapa hal seperti lokasi dan waktu penjemputan. Pelayanan taxi ini sangat amat baik. Mobilnya besar dan lega (seperti limosin) dan tepat waktu. Kita tak perlu mengeluarkan uang lagi (kecuali kita mau memberikan tip kepada _driver_).
 
@@ -359,24 +359,24 @@ Salah satu rezeki lainnya adalah kami mendapatkan _free upgrade room_ ke __Junio
 
 Ini adalah _view_ dari jendela kamar kami yang langsung menghadap laut.
 
-![sumber: dokumentasi ikanx101.com](view.jpg){fig-align="center" width="350"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/view.jpg){fig-align="center" width="350"}
 
 Setelah beristirahat, kami berjalan kaki menuju Hagya Sofia. Jika kami tidak salah membaca, Hagya Sofia dan _Topkapi Palace_ berada di satu komplek. Untuk masuk ke dalam, kita wajib membeli tiket sebesar 50 Euro per orang.
 
-![sumber: dokumentasi ikanx101.com](aya.jpg){fig-align="center" width="350"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/aya.jpg){fig-align="center" width="350"}
 
 
 Di area tersebut kita bisa temukan banyak pedagang penjual makanan dan minuman khas Turki. Ada satu kuliner yang kami coba, yaki kentang kukus yang bisa diisi berbagai _topping_.
 
-![sumber: dokumentasi ikanx101.com](kentang.jpg){fig-align="center" width="350"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/kentang.jpg){fig-align="center" width="350"}
 
 Setelah berputar-putar di area tersebut dan _Blue Mosque_, kami berjalan lagi ke _Grand Bazaar_. Menurut saya, tempat ini seperti pasar baru karena memang merupakan pasar yang sangat luas di Istanbul. Hati-hati tersesat karena tata letaknya seperti labirin.
 
-![sumber: dokumentasi ikanx101.com](bazar.jpg){fig-align="center" width="350"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/bazar.jpg){fig-align="center" width="350"}
 
 Di tengah-tengah perjalanan, kami sempatkan beristirahat menikmati sajian khas Turki yakni _baklava_ dan _Turkish delight_. Salah satu penjual _baklava_ terkenal adalah __Hafiz Mustafa__ yang lokasinya tersebar di beberapa tempat di _Grand Bazaar_.
 
-![sumber: dokumentasi ikanx101.com](baklava.jpg){fig-align="center" width="350"}
+![sumber: dokumentasi ikanx101.com](../../../assets/images/umrah/baklava.jpg){fig-align="center" width="350"}
 
 Ada beberapa hal yang menarik saya temukan di Istanbul:
 

@@ -97,7 +97,7 @@ melakukan hal serupa dengan cara membeli tiket pesawat dari maskapai
 > ![4 \times 24](https://latex.codecogs.com/svg.latex?4%20%5Ctimes%2024 "4 \times 24")
 > jam dan tidak boleh dilanggar!
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/prolog1.png" data-fig-align="center" width="650" />
+![](/assets/images/umrah/prolog1.png){: width="650"}
 
 **Perlu saya informasikan bahwa Arab Saudi memperbolehkan pelancong
 menggunakan semua jenis visa untuk melakukan umrah.**
@@ -124,8 +124,7 @@ Caranya sederhana, yakni:
     pembelian tiket, maka menu *visa stop-over* baru akan muncul saat
     tanggalan *under 90 days*.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/flight1.png" data-fig-align="center" width="650"
-alt="sumber: SaudiA" />
+![sumber: SaudiA](/assets/images/umrah/flight1.png){: width="650"}
 
 Setelah itu, kami cukup cari dan *book* akomodasi sesuai dengan *budget*
 yang disetujui bersama.
@@ -293,8 +292,7 @@ Kalaupun naik taksi, kami tetap harus *geret-geret* koper ke sana.
 Selain itu, pada pertengahan tahun, saya mendapati video Youtubers
 Madinah yang memberikan saran terkait Bus 400.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/bus400.png" data-fig-align="center" width="650"
-alt="sumber: situs resmi Bus Madinah" />
+![sumber: situs resmi Bus Madinah](/assets/images/umrah/bus400.png){: width="650"}
 
 Kami naik bus dari *gate* 5 Bandara Madinah. Tidak susah mencarinya
 karena Bandara Madinah sangat mungil. Cari saja pintu keluar paling
@@ -369,8 +367,7 @@ lulusan S1 - S3 di Universitas Islam Madinah yang menjadi penceramah
 rutin di sana. *InsyaAllah* banyak mutiara hikmah yang bisa dipetik
 setiap harinya.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/pintu19.jpeg" data-fig-align="center" width="400"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/pintu19.jpeg){: width="400"}
 
 Akan ada pemandangan luar biasa setiap waktu tersebut di pintu 19. Kita
 bisa melihat banyaknya jamaah pria Indonesia yang berkumpul di sana.
@@ -385,8 +382,7 @@ Padalarang ke Halim. Jika speedometernya benar, Whoosh digeber langsung
 naik ke *top speed*-nya di sekitar 300 kmh dan pelan-pelan menurun
 selepas Cikunir.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/stasiun.jpeg" data-fig-align="center" width="650"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/stasiun.jpeg){: width="650"}
 
 Saat hendak berpindah dari Madinah ke Mekkah, kami memesan tiket HHR
 (pp). Ekspektasi saya adalah pengalaman yang mirip dengan Whoosh bisa
@@ -404,8 +400,7 @@ saya dengan menumpuk koper saya di atas koper orang lain sedangkan koper
 istri saya ditaruh di kabin atas tempat duduk. *Lumayan juga sih
 mengangkat kopernya, hehe*.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/kabin_hhr.jpeg" data-fig-align="center" width="400"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/kabin_hhr.jpeg){: width="400"}
 
 HHR dari Madinah ke Makkah hanya punya satu pemberhentian di tengah,
 yakni Jeddah.
@@ -474,14 +469,11 @@ sekitar Masjid Nabawi dan Masjidil Haram. Apa saja?
 Restoran ini ada di gedung **Taiba Front** di lantai 2 di atas
 supermarket **Bin Dawood**.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/ciken1.jpg" data-fig-align="center" width="400"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/ciken1.jpg){: width="400"}
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/ciken2.jpg" data-fig-align="center" width="400"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/ciken2.jpg){: width="400"}
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/ciken3.jpg" data-fig-align="center" width="400"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/ciken3.jpg){: width="400"}
 
 *Review* saya terhadap restoran ini:
 
@@ -497,8 +489,7 @@ ada persis di depan lobi hotel. Selain itu, kita bsa mendapatkan cabang
 *Karak Express* lainnya di dekat pintu masuk museum *Prophet Muhammad*
 di depan *Raudhah*.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/karak.png" data-fig-align="center" width="400"
-alt="sumber: IG Karak" />
+![sumber: IG Karak](/assets/images/umrah/karak.png){: width="400"}
 
 *Review* saya terhadap restoran ini:
 
@@ -511,8 +502,7 @@ Salah satu restoran yang sedang viral di Arab Saudi adalah *Romansiah*.
 Di Mekkah, lokasinya ada di gedung Jabal Omar lantai 2. Cukup jalan
 lurus dari pintu 79 Masjidil Haram dan menyebrang jalan saja.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/romansiah.jpg" data-fig-align="center" width="400"
-alt="sumber: IG Romansiah" />
+![sumber: IG Romansiah](/assets/images/umrah/romansiah.jpg){: width="400"}
 
 *Review* saya terhadap restoran ini:
 
@@ -528,8 +518,7 @@ Life* di lantai tiga (atau lantai dua kalau tidak salah). Hal yang
 menarik adalah, kami makan di sini selepas maghrib dan resto ini berisi
 semua orang lokal. Praktis hanya kami berdua yang merupakan pendatang.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/zaitoon.jpg" data-fig-align="center" width="450"
-alt="sumber: Pemandangan di depan restoran - dokumentasi ikanx101.com" />
+![sumber: Pemandangan di depan restoran - dokumentasi ikanx101.com](/assets/images/umrah/zaitoon.jpg){: width="450"}
 
 *Review* saya terhadap restoran ini:
 
@@ -557,8 +546,7 @@ hingga sore jam 16.
 > waktu kunjungan kita. *Barcode* tersebut yang kemudian akan di-*scan*
 > oleh petugas di pintu masuk *Raudhah*.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/raudhah.png" data-fig-align="center" width="350"
-alt="sumber: Detik-detik pemeriksaan barcode di depan pintu Raudhah - dokumentasi ikanx101.com" />
+![sumber: Detik-detik pemeriksaan barcode di depan pintu Raudhah - dokumentasi ikanx101.com](/assets/images/umrah/raudhah.png){: width="350"}
 
 Setelah kita bisa masuk, kita cukup mengikuti arahan petugas yang ada di
 dalam. Sebenarnya kita bisa berlama-lama di dalam *Raudhah* tapi karena
@@ -585,8 +573,7 @@ Kenapa hanya satu galon saja?
 > (galon) Zamzam. Sambil berdoa semoga saat transit di Jeddah nanti
 > dimudahkan untuk membeli satu galon lagi.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/zam.jpeg" data-fig-align="center" width="350"
-alt="sumber: Outlet Penjualan Zamzam di Bandara Madinah - dokumentasi ikanx101.com" />
+![sumber: Outlet Penjualan Zamzam di Bandara Madinah - dokumentasi ikanx101.com](/assets/images/umrah/zam.jpeg){: width="350"}
 
 Saat berada di kounter *check in* *Saudi Airlines*, saya diinfokan bahwa
 penerbangan saya dari Medinah - Istanbul - Jeddah - Soetta merupakan
@@ -639,8 +626,7 @@ Airlines*.
 
 > Justru saya mendapatkan kelebihan satu Zamzam - Alhamdulillah.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/duazam.jpeg" data-fig-align="center" width="350"
-alt="sumber: Dua Zamzam di Akhir Perjalanan - dokumentasi ikanx101.com" />
+![sumber: Dua Zamzam di Akhir Perjalanan - dokumentasi ikanx101.com](/assets/images/umrah/duazam.jpeg){: width="350"}
 
 Oh iya sebagai informasi, Zamzam tidak dihitung sebagai bagasi dan *free
 of charge* di *Saudi Airlines*. Proses *drop*-nya juga dilakukan
@@ -650,8 +636,7 @@ Sesampainya di Soetta, *alhamdulillah* semua koper kami muncul secara
 berbarengan. Sedangkan Zamzam bisa kita ambil di konter khusus Zamzam di
 ujung terminal 3 Soetta.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/konterzam.jpeg" data-fig-align="center" width="350"
-alt="sumber: Konter Pengambilan Zamzam - dokumentasi ikanx101.com" />
+![sumber: Konter Pengambilan Zamzam - dokumentasi ikanx101.com](/assets/images/umrah/konterzam.jpeg){: width="350"}
 
 ## Tips *Booking* *Private Taxi Transfer* Bandara Istanbul - Hotel (pp)
 
@@ -668,8 +653,7 @@ Saya akhirnya coba buka aplikasi *booking.com* dan mendapatkan penawaran
 yang sangat baik. Untuk taxi Bandara - Hotel (pp) saya hanya cukup
 membayarkan 47 Euro.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/tazi.jpeg" data-fig-align="center" width="350"
-alt="sumber: Private Taxi di booking.com - dokumentasi ikanx101.com" />
+![sumber: Private Taxi di booking.com - dokumentasi ikanx101.com](/assets/images/umrah/tazi.jpeg){: width="350"}
 
 Biasanya H-1, petugas *admin taxi* akan menghubungi kita melalui
 *Whatsapp* untuk mengkonfirmasi beberapa hal seperti lokasi dan waktu
@@ -696,39 +680,34 @@ Salah satu rezeki lainnya adalah kami mendapatkan *free upgrade room* ke
 
 Ini adalah *view* dari jendela kamar kami yang langsung menghadap laut.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/view.jpg" data-fig-align="center" width="350"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/view.jpg){: width="350"}
 
 Setelah beristirahat, kami berjalan kaki menuju Hagya Sofia. Jika kami
 tidak salah membaca, Hagya Sofia dan *Topkapi Palace* berada di satu
 komplek. Untuk masuk ke dalam, kita wajib membeli tiket sebesar 50 Euro
 per orang.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/aya.jpg" data-fig-align="center" width="350"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/aya.jpg){: width="350"}
 
 Di area tersebut kita bisa temukan banyak pedagang penjual makanan dan
 minuman khas Turki. Ada satu kuliner yang kami coba, yaki kentang kukus
 yang bisa diisi berbagai *topping*.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/kentang.jpg" data-fig-align="center" width="350"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/kentang.jpg){: width="350"}
 
 Setelah berputar-putar di area tersebut dan *Blue Mosque*, kami berjalan
 lagi ke *Grand Bazaar*. Menurut saya, tempat ini seperti pasar baru
 karena memang merupakan pasar yang sangat luas di Istanbul. Hati-hati
 tersesat karena tata letaknya seperti labirin.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/bazar.jpg" data-fig-align="center" width="350"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/bazar.jpg){: width="350"}
 
 Di tengah-tengah perjalanan, kami sempatkan beristirahat menikmati
 sajian khas Turki yakni *baklava* dan *Turkish delight*. Salah satu
 penjual *baklava* terkenal adalah **Hafiz Mustafa** yang lokasinya
 tersebar di beberapa tempat di *Grand Bazaar*.
 
-<img src="https://raw.githubusercontent.com/ikanx101/ikanx101.github.io/master/_posts/lainnya/umrah/baklava.jpg" data-fig-align="center" width="350"
-alt="sumber: dokumentasi ikanx101.com" />
+![sumber: dokumentasi ikanx101.com](/assets/images/umrah/baklava.jpg){: width="350"}
 
 Ada beberapa hal yang menarik saya temukan di Istanbul:
 
