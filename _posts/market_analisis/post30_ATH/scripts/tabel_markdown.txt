@@ -1,0 +1,54 @@
+### Tabel 1. Sejarah fiktif merek Sejuk
+
+| Tahun | Populasi target (juta) | Penetrasi | Frekuensi (sachet/pengguna/thn) | Sachet (juta) | Pertumbuhan |
+|---|---|---|---|---|---|
+| 2017 | 128,0 | 9,8% | 48,0 | 600 | - |
+| 2018 | 129,3 | 10,1% | 49,0 | 640 | 6,7% |
+| 2019 | 130,6 | 10,6% | 50,0 | 690 | 7,8% |
+| 2020 | 131,9 | 10,5% | 47,0 | 650 | -5,8% |
+| 2021 | 133,2 | 11,1% | 50,0 | 740 | 13,8% |
+| 2022 | 134,5 | 11,5% | 53,0 | 820 | 10,8% |
+| 2023 | 135,9 | 11,0% | 52,0 | 775 | -5,5% |
+| 2024 | 137,2 | 10,5% | 51,0 | 735 | -5,2% |
+| 2025 | 138,6 | 10,2% | 50,5 | 715 | -2,7% |
+| 2026 | 140,0 | 10,0% | 50,0 | 700 | -2,1% |
+
+
+### Tabel 2. Tiga cara (di atas kertas) mencapai 1.000 juta sachet di 2035
+
+| Skenario | Populasi target (juta) | Penetrasi | Frekuensi | Sachet (juta) | Dibanding rekor sejarah |
+|---|---|---|---|---|---|
+| Hari ini (2026) | 140,0 | 10,0% | 50,0 | 700 | - |
+| A. Semua dari pengguna baru | 153,1 | 13,1% | 50,0 | 1.000 | Penetrasi 14% di atas rekor |
+| B. Semua dari minum lebih sering | 153,1 | 10,0% | 65,3 | 1.000 | Frekuensi 23% di atas rekor |
+| C. Campuran | 153,1 | 12,0% | 54,4 | 1.000 | Penetrasi 4%, frekuensi 3% vs rekor |
+
+
+### Tabel 3. Jalur tahunan skenario C (angka sachet = hasil perkalian)
+
+| Tahun | Populasi target (juta) | Penetrasi | Pengguna (juta) | Frekuensi | Sachet (juta) | Pertumbuhan |
+|---|---|---|---|---|---|---|
+| 2026 | 140,0 | 10,00% | 14,0 | 50,0 | 700 | - |
+| 2027 | 141,4 | 10,22% | 14,5 | 50,5 | 730 | 4,3% |
+| 2028 | 142,8 | 10,44% | 14,9 | 51,0 | 760 | 4,2% |
+| 2029 | 144,2 | 10,67% | 15,4 | 51,5 | 792 | 4,1% |
+| 2030 | 145,7 | 10,89% | 15,9 | 52,0 | 824 | 4,1% |
+| 2031 | 147,1 | 11,11% | 16,3 | 52,5 | 858 | 4,0% |
+| 2032 | 148,6 | 11,33% | 16,8 | 52,9 | 892 | 4,0% |
+| 2033 | 150,1 | 11,56% | 17,3 | 53,4 | 927 | 3,9% |
+| 2034 | 151,6 | 11,78% | 17,9 | 53,9 | 963 | 3,9% |
+| 2035 | 153,1 | 12,00% | 18,4 | 54,4 | 1.000 | 3,8% |
+
+
+
+### Angka kunci
+
+- ATH: 820 juta (2022)
+- 2026: 700 juta
+- Populasi target 2035: 153,1 juta
+- CAGR dibutuhkan: 4,04%
+- Rata-rata pertumbuhan histori: 1,99%
+- Jalan seperti biasa 2035: 836 juta
+- Peluang tembus target (simulasi): 16,8%
+- Peluang lewat ATH lama: 48,2%
+- Rekor penetrasi: 11,5% | rekor frekuensi: 53,0
