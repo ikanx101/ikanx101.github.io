@@ -1,0 +1,74 @@
+> Semua angka di tabel ini REKAAN (ilustrasi). Bukan hasil survei.
+
+### Opportunity score 5 job
+
+| Job | Importance (%) | Satisfaction (%) | Opportunity score |
+|---|---|---|---|
+| Membuat kulit lembap | 84,5 | 42,8 | 12,62 |
+| Melindungi dari kuman | 88,0 | 60,5 | 11,55 |
+| Membersihkan badan | 94,5 | 78,2 | 11,08 |
+| Menghilangkan bau badan | 82,2 | 55,4 | 10,90 |
+| Mencerahkan kulit | 76,8 | 51,2 | 10,24 |
+
+
+### G2 data
+
+| Kategori | Jenis | % ibu |
+|---|---|---|
+| Minum air putih yang cukup | Solusi tanpa merek | 61,3 |
+| Lotion & pelembap badan | Produk dari kategori lain | 54,7 |
+| Sabun biasa (batang/cair tanpa pelembap) | Produk dari kategori lain | 48,2 |
+| Sabun mandi pelembap | Satu kategori dengan brand | 38,6 |
+| Minyak & baby oil | Produk dari kategori lain | 14,5 |
+| Vitamin & suplemen | Produk dari kategori lain | 6,8 |
+| Makanan (buah, sayur, dll.) | Produk dari kategori lain | 3,2 |
+| Tidak pakai produk apa pun | Solusi tanpa merek | 1,0 |
+
+
+### G3 data
+
+| job | Sabun mandi pelembap | Sabun biasa | Lotion & pelembap badan | Minyak & baby oil | Vitamin & suplemen | Makanan (buah, sayur) | Tidak pakai produk apa pun |
+|---|---|---|---|---|---|---|---|
+| Melindungi kulit dari kuman | 14 | 52 | 8 | 5 | 12 | 4 | 21 |
+| Membersihkan badan | 26 | 58 | 6 | 4 | 2 | 2 | 6 |
+| Membuat kulit lembap | 39 | 48 | 55 | 14 | 7 | 3 | 1 |
+| Mencerahkan kulit | 19 | 30 | 47 | 8 | 14 | 5 | 14 |
+| Menghilangkan bau badan | 22 | 47 | 7 | 4 | 3 | 2 | 33 |
+
+
+### Tanpa produk vs pakai produk
+
+| Job | n tanpa produk | % dari 400 | Puas, tanpa produk | Puas, pakai produk |
+|---|---|---|---|---|
+| Menghilangkan bau badan | 132 | 33,0 | 53,8 | 51,5 |
+| Melindungi kulit dari kuman |  84 | 21,0 | 60,7 | 66,5 |
+| Mencerahkan kulit |  56 | 14,0 | 50,0 | 55,5 |
+| Membersihkan badan |  24 | 6,0 | 70,8 | 77,9 |
+
+
+### Cara ibu membuat kulit tetap lembap
+
+| Cara | n | % |
+|---|---|---|
+| Produk + cara non-produk (minum air putih, minyak, dll.) | 272 | 68,0 |
+| Hanya produk | 108 | 27,0 |
+| Hanya cara non-produk |  18 | 4,5 |
+| Tidak melakukan apa-apa |   2 | 0,5 |
+
+
+### 10 outcome teratas job membuat kulit lembap dan tidak kering
+
+| Outcome | Importance | Satisfaction | Opportunity score |
+|---|---|---|---|
+| Kulit terasa lembap sepanjang hari | 8,90 | 6,05 | 11,75 |
+| Kulit tidak terasa kering setelah mandi | 8,80 | 6,20 | 11,40 |
+| Kulit terasa lembut saat disentuh | 8,55 | 5,90 | 11,20 |
+| Kulit tidak bersisik atau mengelupas | 8,30 | 5,72 | 10,88 |
+| Kulit tidak terasa tertarik setelah mandi | 8,15 | 5,60 | 10,70 |
+| Kulit tetap lembap walau mandi dua kali sehari | 7,95 | 5,50 | 10,40 |
+| Mandi terasa nyaman, tidak lengket | 8,05 | 5,85 | 10,25 |
+| Memakai bahan-bahan alami | 7,85 | 5,65 | 10,05 |
+| Ibu lega karena kulit anak tidak kering | 7,75 | 5,55 | 9,95 |
+| Ibu senang karena kulit keluarganya terlihat sehat | 7,70 | 5,60 | 9,80 |
+
+

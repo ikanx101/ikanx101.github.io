@@ -202,8 +202,8 @@ Lalu apakah ibu-ibu ini sebenarnya kecewa dan sedang menunggu produk yang tepat?
 | _Job_ | n tanpa produk | Puas (tanpa produk) | Puas (pakai produk) |
 |---|---|---|---|
 | Membersihkan badan | 24 | 70,8% | 77,9% |
-| Mencerahkan kulit | 56 | 50,0% | 55,4% |
-| Melindungi kulit dari kuman | 84 | 60,9% | 66,4% |
+| Mencerahkan kulit | 56 | 50,0% | 55,5% |
+| Melindungi kulit dari kuman | 84 | 60,7% | 66,5% |
 | Menghilangkan bau badan | 132 | **53,8%** | **51,5%** |
 
 Ibu yang tidak membeli apa pun **hampir sama puasnya** dengan ibu yang membeli produk. Untuk _job_ bau badan, mereka bahkan **sedikit lebih puas**.
