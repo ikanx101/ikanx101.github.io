@@ -1,0 +1,19 @@
+"kelompok","tipe_outlet","kemasan","persen_selama","persen_pasca"
+"Campaign A","Modern","Kemasan kecil",10.1,4.7
+"Campaign A","Modern","Kemasan besar",6.9,3.3
+"Campaign A","Online","Kemasan kecil",10.1,4.7
+"Campaign A","Online","Kemasan besar",6.9,3.3
+"Campaign A","Tradisional","Kemasan kecil",10.1,4.7
+"Campaign A","Tradisional","Kemasan besar",6.9,3.3
+"Campaign B","Modern","Kemasan kecil",1,0
+"Campaign B","Modern","Kemasan besar",7.6,0
+"Campaign B","Online","Kemasan kecil",12,-1
+"Campaign B","Online","Kemasan besar",54.2,-5.8
+"Campaign B","Tradisional","Kemasan kecil",1,0
+"Campaign B","Tradisional","Kemasan besar",7.6,0
+"Campaign C","Modern","Kemasan kecil",2,3
+"Campaign C","Modern","Kemasan besar",2,3
+"Campaign C","Online","Kemasan kecil",2,3
+"Campaign C","Online","Kemasan besar",2,3
+"Campaign C","Tradisional","Kemasan kecil",2,3
+"Campaign C","Tradisional","Kemasan besar",2,3

@@ -1,0 +1,41 @@
+"kode_wilayah","nama_wilayah","tipe","pulau","populasi_ribu","persen_urban","penetrasi_internet","persen_ses_ab","usia_median","persen_pengguna_medsos","persen_muslim","tumbuh_tahunan_sellout","nilai_2026_juta","lonjakan_max","perubahan_outlet","lolos_cek_data","sellout_per_kapita_2026","blok","kelompok","terpilih_studi"
+"KW01","Kab. Sukamaju","Kabupaten","Kalimantan",346,35.4,54.5,12.6,31.5,47.4,85.8,0.073,168.5,0.216,1.11,TRUE,487,,,FALSE
+"KW02","Kab. Tirtamulya","Kabupaten","Sumatera",1454,43.1,61.2,21.5,33.9,55.2,90.6,0.0904,955,0.119,1.09,TRUE,657,"Blok 2","Campaign B",TRUE
+"KW03","Kab. Karangsari","Kabupaten","Jawa",1221,45.6,60.1,28.1,33,50.1,83.5,0.0998,910.3,0.158,1.11,TRUE,746,"Blok 2","Campaign C",TRUE
+"KW04","Kota Wanareja","Kota","Sulawesi",811,95.9,80.7,19.2,32,76.6,64.8,0.191,662.5,0.185,1.23,TRUE,817,"Blok 3","Kontrol",TRUE
+"KW05","Kab. Cipta Asri","Kabupaten","Sumatera",1335,42.3,63.3,12.4,34.3,58.1,94.8,0.1708,543.9,0.15,1.05,TRUE,407,,,FALSE
+"KW06","Kab. Sumberlaras","Kabupaten","Jawa",1515,54,65.4,20.8,25.6,59.7,87.1,0.1274,810.9,0.151,1.09,TRUE,535,,,FALSE
+"KW07","Kota Mekarjaya","Kota","Jawa",922,97.5,83.1,30.9,29.8,80.4,97.3,0.2271,1049.4,0.626,3,FALSE,1138,,,FALSE
+"KW08","Kab. Gunungsari","Kabupaten","Jawa",2748,34.1,51.3,20.2,34.1,42,93.4,0.0667,541.3,0.103,1.08,TRUE,197,,,FALSE
+"KW09","Kota Rawabening","Kota","Kalimantan",887,84.9,73.6,27.8,26.3,69.4,83.6,0.1443,833.1,0.171,1,TRUE,939,,,FALSE
+"KW10","Kota Talaga Biru","Kota","Kalimantan",904,76,74.3,24.3,33.1,76.3,84.6,0.1362,974.3,0.158,1,TRUE,1078,,,FALSE
+"KW11","Kota Sindangkasih","Kota","Sulawesi",387,88.1,80.6,26.9,30.8,73.5,71.4,0.1454,521.5,0.13,1.11,TRUE,1348,"Blok 5","Campaign C",TRUE
+"KW12","Kab. Banyuasri","Kabupaten","Kalimantan",819,39.4,61.8,18,31.4,52.1,74.4,0.0313,336.6,0.135,1,TRUE,411,"Blok 4","Campaign A",TRUE
+"KW13","Kab. Lembah Hijau","Kabupaten","Jawa",1377,39.1,58.2,23.6,31.3,51.6,95.7,0.1371,533.3,0.168,1.1,TRUE,387,"Blok 2","Kontrol",TRUE
+"KW14","Kota Pasirwangi","Kota","Sulawesi",342,80.5,71.2,23.5,28.4,71.1,77.3,0.0939,257.4,0.238,1,TRUE,753,,,FALSE
+"KW15","Kab. Mulyorejo","Kabupaten","Sumatera",716,38,47.4,18.2,31.9,40.3,97,0.0728,245.9,0.247,1.2,TRUE,343,"Blok 1","Campaign A",TRUE
+"KW16","Kab. Tanjung Sepi","Kabupaten","Jawa",1221,33.4,51.7,17.7,37.2,45.1,88.1,0.0733,458.3,0.133,1,TRUE,375,,,FALSE
+"KW17","Kab. Purwadana","Kabupaten","Jawa",817,47,59.7,14.9,33.5,49.3,89.9,-0.0016,311.7,0.163,1.17,TRUE,381,"Blok 4","Campaign B",TRUE
+"KW18","Kab. Bukit Raya","Kabupaten","Kalimantan",852,53.6,56.6,18.7,29.6,50.4,78.8,0.1662,335.7,0.205,1.15,TRUE,394,,,FALSE
+"KW19","Kab. Sidomakmur","Kabupaten","Sumatera",687,25.7,59.5,13.7,30.9,58.7,93.1,0.0048,219.2,0.194,1,TRUE,319,"Blok 4","Campaign C",TRUE
+"KW20","Kota Teluk Indah","Kota","Jawa",1091,92.1,82.1,28.2,25.7,71.4,89.5,0.1467,1394.6,0.147,1,TRUE,1278,,,FALSE
+"KW21","Kab. Batu Kencana","Kabupaten","Sulawesi",1985,59.2,69.6,25.4,26.1,61.9,73,0.1298,1298.7,0.203,1.06,TRUE,654,,,FALSE
+"KW22","Kota Sungai Lestari","Kota","Jawa",532,92,75.9,35.4,24.4,67.2,92.5,0.7967,1127.4,1.328,2.67,FALSE,2119,,,FALSE
+"KW23","Kab. Padang Teduh","Kabupaten","Kalimantan",1515,46.8,66.9,17.4,30.4,63.2,72.6,0.0428,577,0.139,1.04,TRUE,381,"Blok 4","Kontrol",TRUE
+"KW24","Kota Rimbajaya","Kota","Jawa",348,91.3,82.4,30.7,28.6,81.7,94.2,0.1577,485.1,0.299,1.11,TRUE,1394,"Blok 5","Campaign B",TRUE
+"KW25","Kota Lubuk Damai","Kota","Jawa",494,89.3,82.5,24.9,31.7,83.9,96.2,0.2114,520.5,0.186,1.11,TRUE,1054,"Blok 3","Campaign B",TRUE
+"KW26","Kab. Sekarwangi","Kabupaten","Jawa",978,35.2,56.5,14.5,32.8,55.2,93.5,0.1279,287.1,0.183,1.14,TRUE,294,,,FALSE
+"KW27","Kota Kedungasri","Kota","Sumatera",575,94.2,89.2,28.5,26.8,78.8,93.7,0.2189,811.9,0.139,1.33,TRUE,1412,"Blok 5","Kontrol",TRUE
+"KW28","Kota Majasari","Kota","Sulawesi",945,86.3,79.8,29.2,33.7,74.2,81.9,0.1741,913.7,0.137,1.06,TRUE,967,"Blok 3","Campaign C",TRUE
+"KW29","Kab. Wonoasih","Kabupaten","Sumatera",1035,38.5,56.8,16.6,31.2,51.7,90,0.1047,360.8,0.129,1.06,TRUE,349,"Blok 1","Campaign B",TRUE
+"KW30","Kota Tegal Permai","Kota","Kalimantan",608,91.1,75.6,34.6,28.4,70.9,64.4,0.0816,840.4,0.316,1.2,TRUE,1382,,,FALSE
+"KW31","Kab. Sukaresmi","Kabupaten","Jawa",2094,84.7,76.2,29.8,27.4,74.3,91.3,0.0908,1921.2,0.131,1.06,TRUE,918,,,FALSE
+"KW32","Kota Cikembang","Kota","Sumatera",460,83.5,85.1,29.4,33.3,77.2,94.7,0.1965,496.9,0.197,1.12,TRUE,1080,"Blok 3","Campaign A",TRUE
+"KW33","Kota Selaras","Kota","Sumatera",304,98,79.2,25.8,28.4,70.4,94,-0.0275,409.9,0.165,1.25,TRUE,1348,,,FALSE
+"KW34","Kab. Dharmaraya","Kabupaten","Jawa",688,15,45.2,8.5,29.8,39.5,94.2,-0.0108,161.7,0.301,1.09,TRUE,235,,,FALSE
+"KW35","Kab. Ponorawa","Kabupaten","Sumatera",920,51.2,61.6,17.8,33.1,57.7,99,0.2481,624.4,0.127,1.23,TRUE,679,,,FALSE
+"KW36","Kab. Kertajaya","Kabupaten","Jawa",1709,53.5,66.8,21,33.6,59.4,94.2,0.115,1072.3,0.223,1.08,TRUE,627,"Blok 2","Campaign A",TRUE
+"KW37","Kab. Giri Mulya","Kabupaten","Jawa",1093,27,51.3,14.9,30.5,46,99,0.0872,310.2,0.217,1.06,TRUE,284,"Blok 1","Kontrol",TRUE
+"KW38","Kota Seruni","Kota","Jawa",276,89.9,77,24.7,26.9,68.5,93.4,0.1911,451.2,0.195,1.25,TRUE,1635,"Blok 5","Campaign A",TRUE
+"KW39","Kota Arga Pura","Kota","Jawa",1290,84.7,75.2,32.4,30.5,63.5,90.9,0.1805,1475.6,0.242,1.05,TRUE,1144,,,FALSE
+"KW40","Kab. Muara Tenang","Kabupaten","Jawa",1030,48.6,57.1,21.9,32.1,50.9,95.7,0.0745,452.7,0.17,1.07,TRUE,440,"Blok 1","Campaign C",TRUE
