@@ -44,7 +44,7 @@ Contoh klasiknya: orang tidak butuh bor 6 mm. Orang butuh **lubang** 6 mm di din
 
 ODI membuat ide ini bisa **diukur**. Setiap _job_ dipecah menjadi banyak _outcome_, lalu konsumen menilai **_importance_** dan **_satisfaction_**-nya. Dari dua angka itu dihitung _opportunity score_:
 
-$$\text{opportunity} = \text{importance} + \max(\text{importance} - \text{satisfaction}, 0)$$
+![opportunity = importance + max(importance - satisfaction, 0)](https://latex.codecogs.com/png.latex?%5Cdpi%7B150%7D%20%5Ctext%7Bopportunity%7D%20%3D%20%5Ctext%7Bimportance%7D%20%2B%20%5Cmax%28%5Ctext%7Bimportance%7D%20-%20%5Ctext%7Bsatisfaction%7D%2C%200%29)
 
 Skor di atas 10 biasanya kita sebut **_underserved_**: penting, tapi belum dilayani dengan baik.
 

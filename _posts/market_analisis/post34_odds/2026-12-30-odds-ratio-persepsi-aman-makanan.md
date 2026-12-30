@@ -67,7 +67,7 @@ Ini tabel silang antara rasa dan persepsi aman:
 
 **_Odds_** adalah jumlah yang menjawab aman dibagi yang menjawab tidak aman. **_Odds ratio_ (OR)** adalah perbandingan dua _odds_:
 
-$$OR = \frac{59/38}{44/59} = 2{,}08$$
+![OR = (59/38) / (44/59) = 2,08](https://latex.codecogs.com/png.latex?%5Cdpi%7B150%7D%20OR%20%3D%20%5Cfrac%7B59%2F38%7D%7B44%2F59%7D%20%3D%202%7B%2C%7D08)
 
 - **OR > 1**: atribut itu berasosiasi dengan rasa aman yang lebih tinggi.
 - **OR = 1**: tidak ada bedanya.
