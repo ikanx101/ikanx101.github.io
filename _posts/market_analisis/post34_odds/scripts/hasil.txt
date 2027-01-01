@@ -1,0 +1,374 @@
+== Profil (%)
+       alami    garam_pas     gula_pas     berlemak  enak_sekali        mahal 
+        52.5         56.5         51.0         48.0         48.5         45.5 
+ porsi_besar      pewarna     pengawet penguat_rasa         aman 
+        52.0         50.5         54.5         47.5         51.5 
+
+== Tabel silang
+    aman
+enak  0  1
+   0 59 44
+   1 38 59
+        aman
+pengawet  0  1
+       0 31 60
+       1 66 43
+
+== Satu per satu
+                OR    lo     hi     p
+alami        8.989 4.736 17.060 0.000
+garam_pas    2.445 1.378  4.336 0.002
+gula_pas     3.297 1.847  5.885 0.000
+berlemak     0.505 0.288  0.887 0.017
+enak_sekali  2.082 1.184  3.661 0.011
+mahal        1.516 0.866  2.655 0.145
+porsi_besar  1.122 0.644  1.956 0.683
+pewarna      0.242 0.134  0.436 0.000
+pengawet     0.337 0.189  0.601 0.000
+penguat_rasa 0.317 0.178  0.566 0.000
+
+== Gabungan
+                 OR    lo     hi     p
+alami        10.879 4.103 28.843 0.000
+garam_pas     3.922 1.790  8.594 0.001
+gula_pas      3.844 1.794  8.237 0.001
+berlemak      0.535 0.252  1.133 0.102
+enak_sekali   0.272 0.099  0.752 0.012
+mahal         1.611 0.739  3.510 0.230
+porsi_besar   1.380 0.643  2.960 0.408
+pewarna       0.307 0.140  0.674 0.003
+pengawet      0.899 0.400  2.023 0.798
+penguat_rasa  0.382 0.177  0.824 0.014
+
+== Profil menurut rasa (%)
+  enak_sekali alami garam_pas gula_pas pewarna penguat_rasa
+1           0  29.1      47.6     39.8    56.3         55.3
+2         100  77.3      66.0     62.9    44.3         39.2
+
+== Profil menurut pengawet (%)
+  pengawet alami garam_pas gula_pas pewarna penguat_rasa
+1        0  72.5      57.1     57.1    28.6         37.4
+2      100  35.8      56.0     45.9    68.8         56.0
+
+== Jalur OR 'enak sekali'
+        langkah    OR     lo    hi      p
+      Sendirian 2.082 1.1839 3.661 0.0109
+        + alami 0.643 0.2946 1.404 0.2676
+  + asinnya pas 0.497 0.2202 1.120 0.0916
+ + manisnya pas 0.376 0.1590 0.890 0.0261
+      + pewarna 0.338 0.1352 0.844 0.0202
+ + penguat rasa 0.327 0.1290 0.828 0.0183
+      + sisanya 0.272 0.0986 0.752 0.0121
+
+== Jalur OR 'pengawet'
+        langkah    OR    lo    hi        p
+      Sendirian 0.337 0.189 0.601 0.000229
+        + alami 0.616 0.315 1.206 0.157572
+      + pewarna 0.892 0.430 1.853 0.759868
+ + penguat rasa 0.971 0.462 2.044 0.939149
+      + sisanya 0.899 0.400 2.023 0.797804
+
+== Produk alami + asin pas + manis pas: jumlah & aman, menurut rasa
+    aman
+enak  0  1
+   0  0  7
+   1  4 28
+
+== Kesehatan model
+VIF maks: 1.64 
+AUC di data sendiri: 0.872  AUC 10-fold CV: 0.833 
+Uji interaksi enak x (alami, garam, gula, pewarna, penguat): p = 0.702 
+
+== Akurasi (%)
+Tebakan mayoritas: 51.5 
+Data sendiri:
+     akurasi sensitivitas spesifisitas          ppv          npv          AUC 
+        77.5         76.7         78.4         79.0         76.0         87.2 
+       brier 
+        14.4 
+Validasi silang 10-fold, rata-rata 200 ulangan:
+     akurasi sensitivitas spesifisitas          ppv          npv          AUC 
+        74.8         74.5         75.2         76.1         73.6         83.2 
+       brier 
+        16.8 
+1.000 survei baru @200 responden, model tidak dilatih ulang (rata-rata, 2,5%, 97,5%):
+             rata 2.5% 97.5%
+akurasi      77.1 71.5  82.5
+sensitivitas 79.9 71.8  87.2
+spesifisitas 74.7 66.7  82.5
+ppv          73.4 64.5  81.7
+npv          81.0 73.0  87.7
+AUC          85.0 79.9  89.8
+brier        16.0 12.9  19.1
+Akurasi CV model satu atribut:
+alami 75 
+enak_sekali 59 
+pengawet 63 
+Akurasi CV tanpa 'enak_sekali': 74.9 
+
+== Kalibrasi (prediksi validasi silang)
+   kelas  n prediksi aktual benar
+   0-20% 52     9.95   17.3  82.7
+  20-40% 34    31.15   35.3  64.7
+  40-60% 26    49.94   34.6  42.3
+  60-80% 29    71.77   65.5  65.5
+ 80-100% 59    90.84   91.5  91.5
+
+== Kestabilan kesimpulan di 1.000 sampel (%)
+             OR_benar or_naik or_turun signifikan
+alami            8.17   100.0      0.0       99.6
+garam_pas        3.32    99.9      0.1       89.1
+gula_pas         3.32    99.9      0.1       86.5
+berlemak         0.67    13.7     86.3       21.4
+enak_sekali      0.30     0.4     99.6       70.6
+mahal            1.00    47.1     52.9        5.6
+porsi_besar      1.00    52.2     47.8        5.0
+pewarna          0.37     0.4     99.6       75.0
+pengawet         1.00    51.7     48.3        6.0
+penguat_rasa     0.30     0.0    100.0       89.9
+
+== 64 formula DENGAN pengawet, urut peluang
+ enak_sekali alami garam_pas gula_pas pewarna penguat_rasa pengawet    p   lo
+           0     1         1        1       0            0        1 98.3 92.8
+           0     1         1        1       0            1        1 95.7 83.4
+           0     1         1        1       1            0        1 94.7 82.5
+           1     1         1        1       0            0        1 94.1 83.3
+           0     1         1        0       0            0        1 93.8 80.5
+           0     1         0        1       0            0        1 93.7 79.9
+           0     1         1        1       1            1        1 87.4 64.5
+           1     1         1        1       0            1        1 86.0 66.9
+           0     1         1        0       0            1        1 85.5 62.0
+           0     1         0        1       0            1        1 85.2 61.2
+           0     0         1        1       0            0        1 84.5 64.2
+           1     1         1        1       1            0        1 83.3 65.7
+           0     1         1        0       1            0        1 82.6 59.9
+           0     1         0        1       1            0        1 82.4 59.6
+           1     1         1        0       0            0        1 80.9 59.2
+           1     1         0        1       0            0        1 80.6 58.1
+           0     1         0        0       0            0        1 79.9 55.5
+           0     0         1        1       0            1        1 68.2 45.0
+           1     1         1        1       1            1        1 66.2 42.6
+           0     1         1        0       1            1        1 65.2 36.5
+           0     1         0        1       1            1        1 64.7 36.6
+           0     0         1        1       1            0        1 63.4 41.2
+           1     1         1        0       0            1        1 62.5 37.0
+           1     1         0        1       0            1        1 62.0 35.2
+           0     1         0        0       0            1        1 61.0 32.9
+           1     0         1        1       0            0        1 60.7 32.0
+           0     0         1        0       0            0        1 59.6 35.5
+           0     0         0        1       0            0        1 59.2 33.1
+           1     1         1        0       1            0        1 57.4 34.1
+           1     1         0        1       1            0        1 57.0 34.0
+           0     1         0        0       1            0        1 55.9 31.0
+           1     1         0        0       0            0        1 53.0 27.3
+           0     0         1        1       1            1        1 40.7 22.8
+           1     0         1        1       0            1        1 37.9 17.0
+           0     0         1        0       0            1        1 36.9 19.4
+           0     0         0        1       0            1        1 36.4 18.0
+           1     1         1        0       1            1        1 34.8 16.3
+           1     1         0        1       1            1        1 34.4 16.0
+           0     1         0        0       1            1        1 33.4 13.8
+           1     0         1        1       1            0        1 33.1 14.7
+           0     0         1        0       1            0        1 32.2 16.1
+           0     0         0        1       1            0        1 31.7 16.0
+           1     1         0        0       0            1        1 30.8 12.8
+           1     0         1        0       0            0        1 29.7 10.9
+           1     0         0        1       0            0        1 29.3 10.0
+           0     0         0        0       0            0        1 28.3 12.2
+           1     1         0        0       1            0        1 26.5 11.6
+           1     0         1        1       1            1        1 16.3  6.4
+           0     0         1        0       1            1        1 15.7  7.5
+           0     0         0        1       1            1        1 15.4  7.1
+           1     0         1        0       0            1        1 14.2  4.7
+           1     0         0        1       0            1        1 13.9  4.2
+           0     0         0        0       0            1        1 13.4  5.5
+           1     1         0        0       1            1        1 12.4  4.3
+           1     0         1        0       1            0        1 11.8  3.8
+           1     0         0        1       1            0        1 11.6  3.7
+           0     0         0        0       1            0        1 11.1  4.6
+           1     0         0        0       0            0        1 10.0  2.6
+           1     0         1        0       1            1        1  4.9  1.5
+           1     0         0        1       1            1        1  4.8  1.4
+           0     0         0        0       1            1        1  4.6  1.8
+           1     0         0        0       0            1        1  4.1  1.0
+           1     0         0        0       1            0        1  3.3  0.8
+           1     0         0        0       1            1        1  1.3  0.3
+   hi n
+ 99.6 0
+ 98.9 1
+ 98.5 2
+ 97.9 2
+ 98.2 0
+ 98.2 0
+ 96.0 0
+ 94.9 2
+ 95.4 2
+ 95.3 0
+ 94.1 1
+ 92.4 5
+ 93.8 1
+ 93.5 1
+ 92.1 1
+ 92.5 2
+ 92.6 2
+ 85.1 2
+ 83.5 2
+ 85.3 1
+ 85.0 0
+ 80.8 3
+ 82.7 0
+ 83.2 1
+ 83.0 0
+ 83.4 1
+ 79.7 2
+ 80.5 0
+ 76.4 2
+ 77.0 1
+ 78.0 3
+ 76.5 1
+ 60.7 5
+ 65.7 1
+ 59.1 4
+ 60.6 2
+ 59.6 1
+ 58.7 2
+ 59.9 1
+ 58.7 1
+ 53.0 2
+ 54.0 3
+ 58.0 1
+ 58.8 0
+ 61.6 0
+ 52.6 0
+ 49.5 2
+ 35.8 1
+ 31.6 7
+ 31.6 6
+ 36.3 1
+ 38.4 1
+ 30.0 4
+ 30.1 0
+ 31.0 2
+ 31.6 1
+ 25.4 7
+ 32.7 0
+ 15.3 6
+ 15.7 1
+ 11.9 5
+ 15.6 0
+ 13.0 0
+  5.6 1
+
+== Formula pilihan (enak, alami, garam, gula, pewarna, penguat, pengawet)
+ f enak_sekali alami garam_pas gula_pas pewarna penguat_rasa pengawet    p   lo
+ A           0     1         1        1       0            0        1 98.3 92.8
+ B           1     1         1        1       0            0        1 94.1 83.3
+ C           0     1         0        1       0            0        1 93.7 79.9
+ D           0     0         1        1       0            0        1 84.5 64.2
+ E           1     1         1        1       1            1        1 66.2 42.6
+ F           1     0         0        0       1            1        1  1.3  0.3
+ G           1     1         1        1       0            0        0 94.6 86.5
+ H           0     1         1        1       0            0        0 98.5 93.8
+   hi  n
+ 99.6  0
+ 97.9  2
+ 98.2  0
+ 94.1  1
+ 83.5  2
+  5.6  1
+ 97.8 14
+ 99.6  3
+A - B: 4.2 1 11.8 
+A - H (efek pengawet di formula A): -0.2 -2.9 1.7 
+B - E (buang pewarna & penguat): 27.9 11 48.2 
+
+== Perbaikan bertahap dari produk lama (enak + 3 bahan tambahan, tanpa modal)
+       langkah    p
+1         awal  1.3
+2        alami 12.4
+3    garam_pas 34.8
+4     gula_pas 66.2
+5  enak_sekali 87.4
+6      pewarna 95.7
+7 penguat_rasa 98.3
+
+== Efek rata-rata tiap atribut (poin persentase)
+alami         41.5 24.3 53.9 
+garam_pas     20.3 9.1 30.4 
+gula_pas      20.6 9.1 32 
+berlemak      -9.2 -19.8 1.6 
+enak_sekali   -16.4 -26.1 -4.5 
+mahal         7 -4 18 
+porsi_besar   4.6 -6.2 14.8 
+pewarna       -18.4 -31 -5.5 
+pengawet      -1.5 -14.2 9.9 
+penguat_rasa  -14.7 -26.6 -2.9 
+
+== 8 kombinasi TERTINGGI & 8 TERENDAH peluang aman
+ enak_sekali alami garam_pas gula_pas pewarna penguat_rasa pengawet    p   lo
+           0     1         1        1       0            0        0 98.5 93.8
+           0     1         1        1       0            0        1 98.3 92.8
+           0     1         1        1       0            1        0 96.1 85.8
+           0     1         1        1       0            1        1 95.7 83.4
+           0     1         1        1       1            0        0 95.2 83.0
+           0     1         1        1       1            0        1 94.7 82.5
+           1     1         1        1       0            0        0 94.6 86.5
+           0     1         1        0       0            0        0 94.4 83.2
+           1     0         0        1       1            1        1  4.8  1.4
+           0     0         0        0       1            1        1  4.6  1.8
+           1     0         0        0       0            1        0  4.5  1.2
+           1     0         0        0       0            1        1  4.1  1.0
+           1     0         0        0       1            0        0  3.7  0.9
+           1     0         0        0       1            0        1  3.3  0.8
+           1     0         0        0       1            1        0  1.4  0.3
+           1     0         0        0       1            1        1  1.3  0.3
+   hi  n urut
+ 99.6  3    1
+ 99.6  0    2
+ 99.0  1    3
+ 98.9  1    4
+ 98.7  0    5
+ 98.5  2    6
+ 97.8 14    7
+ 98.3  3    8
+ 15.7  1  121
+ 11.9  5  122
+ 17.0  0  123
+ 15.6  0  124
+ 15.5  0  125
+ 13.0  0  126
+  7.0  1  127
+  5.6  1  128
+
+== Rentang peringkat & peluang menurut jumlah modal
+ modal jumlah p_min p_maks  n
+     3     16  66.2   98.5 39
+     2     48  16.3   94.4 68
+     1     48   4.8   81.5 67
+     0     16   1.3   30.5 26
+
+== Data mentah: jumlah modal vs aman
+     aman
+modal  0  1
+    0 23  3
+    1 47 20
+    2 23 45
+    3  4 35
+
+== 1.000 sampel (%)
+enak berbalik arah: 99 
+enak berbalik & keduanya signifikan: 46.3 
+pengawet signifikan negatif saat sendiri, tidak signifikan saat gabungan: 88.4 
+
+== Kunci jawaban
+             sebenarnya satu    OR   lo    hi tertangkap
+alami              8.17 8.99 10.88 4.10 28.84       TRUE
+garam_pas          3.32 2.44  3.92 1.79  8.59       TRUE
+gula_pas           3.32 3.30  3.84 1.79  8.24       TRUE
+berlemak           0.67 0.50  0.53 0.25  1.13       TRUE
+enak_sekali        0.30 2.08  0.27 0.10  0.75       TRUE
+mahal              1.00 1.52  1.61 0.74  3.51       TRUE
+porsi_besar        1.00 1.12  1.38 0.64  2.96       TRUE
+pewarna            0.37 0.24  0.31 0.14  0.67       TRUE
+pengawet           1.00 0.34  0.90 0.40  2.02       TRUE
+penguat_rasa       0.30 0.32  0.38 0.18  0.82       TRUE

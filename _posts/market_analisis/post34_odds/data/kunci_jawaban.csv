@@ -1,0 +1,11 @@
+"parameter","log_odds","OR"
+"alami",2.1,8.17
+"garam_pas",1.2,3.32
+"gula_pas",1.2,3.32
+"berlemak",-0.4,0.67
+"enak_sekali",-1.2,0.3
+"mahal",0,1
+"porsi_besar",0,1
+"pewarna",-1,0.37
+"pengawet",0,1
+"penguat_rasa",-1.2,0.3
